@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.34139645358339, 25.077806036682652]
+      },
+      "properties": {
+        "title": "Diamonds International"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.34331129052671, 25.078199261348793]
+      },
+      "properties": {
+        "title": "Diamonds International Watch & Design"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.34326300674702, 25.078174990068963]
+      },
+      "properties": {
+        "title": "Colombian Emeralds International"
+      }
+    }
+  ]
+}
